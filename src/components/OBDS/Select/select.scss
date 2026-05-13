@@ -1,0 +1,5 @@
+@import url('../Common/common.scss');
+
+.group-select-base {
+  @apply block w-full rounded-md border-0 bg-transparent pb-1 pl-4 pr-2 pt-2 text-gray-800 outline-none placeholder:text-sm focus:ring-0 sm:text-sm sm:leading-6;
+}

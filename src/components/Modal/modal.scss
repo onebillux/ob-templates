@@ -1,0 +1,96 @@
+/* @import url('../core/obCommon.css'); */
+
+.ob-modal {
+  @apply relative z-20;
+
+  .ob-modal-body {
+    @apply fixed inset-0 h-screen overflow-y-auto;
+    .ob-dialog-pannel {
+      max-height: 95vh;
+      box-shadow:
+        0px 30px 30px -20px rgba(50, 50, 50, 0.5),
+        0px 0px 20px rgba(0, 0, 0, 0.1);
+      @apply relative flex flex-col rounded-xl bg-surface-primary/80 bg-gradient-to-r from-white to-blue-50 text-left align-middle backdrop-blur transition-all;
+
+      .ob-modal-title {
+        // @extend .title-bar;
+        @apply m-0 rounded-t-lg border-b bg-primary bg-gradient-to-b from-transparent to-black/20 px-4 py-2.5 text-base;
+      }
+      .ob-warning-modal-title {
+        @extend .warning-bar;
+        @apply m-0 rounded-t-lg border-b px-4 py-2.5 text-base;
+      }
+      .ob-modal-icon {
+        @apply absolute right-4 top-1 -mr-3 flex scale-90 cursor-pointer rounded-full p-2 hover:bg-surface-primary/20;
+      }
+    }
+  }
+}
+
+.ob-modal-content {
+  @apply flex text-center;
+}
+.ob-modal-top-left {
+  @apply justify-start;
+}
+.ob-modal-top-right {
+  @apply justify-end;
+}
+.ob-modal-top-center {
+  @apply justify-center;
+}
+.ob-modal-center-left {
+  @apply min-h-full text-center;
+}
+.ob-modal-center-right {
+  @apply min-h-full items-center justify-end;
+}
+.ob-modal-center {
+  @apply min-h-full items-center justify-center;
+}
+.ob-modal-bottom-left {
+  @apply min-h-full items-end justify-start;
+}
+.ob-modal-bottom-right {
+  @apply min-h-full items-end justify-end;
+}
+.ob-modal-bottom-center {
+  @apply min-h-full items-end justify-center;
+}
+
+// .ob-modal .ob-modal-body .ob-dialog-pannel {
+//   max-height: 95vh;
+//   /* overflow: auto; */
+//   box-shadow: 6px 6px 12px rgba(57, 57, 57, 0.3), -6px -6px 12px white;
+//   @apply relative flex flex-col rounded-xl border border-gray-300 bg-surface-primary text-left align-middle transition-all;
+// }
+
+.title-bar {
+  @apply bg-primary bg-gradient-to-b from-white/30 from-30% to-transparent text-white;
+}
+
+.warning-bar {
+  @apply bg-yellow-300 bg-gradient-to-b from-white/30 from-30% to-transparent text-black;
+}
+.ob-modal:disabled:disabled {
+  cursor: not-allowed;
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity));
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity)) !important;
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity));
+}
+@media (min-width: 640px) {
+  .ob-modal:disabled {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+.ob-modal-footer {
+  @apply flex justify-end rounded-b-xl bg-gray-50/50 p-3;
+}
+.ob-modal-footer .innerfooter {
+  @apply flex justify-end gap-4 p-2;
+}

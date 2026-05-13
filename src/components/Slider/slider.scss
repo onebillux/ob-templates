@@ -1,0 +1,277 @@
+.obds-slider {
+  /* position: relative; */
+}
+.obds-slider .obds-slider-dialog {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  z-index: 20;
+  overflow: hidden;
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+.obds-slider .obds-slider-dialog .obds-slider-dialog-innerdiv {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.obds-slider .obds-slider-dialog .obds-slider-dialog-innerdiv .obds-ami-eneter {
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.obds-slider
+  .obds-slider-dialog
+  .obds-slider-dialog-innerdiv
+  .obds-ami-enterfrom {
+  opacity: 0;
+}
+.obds-slider
+  .obds-slider-dialog
+  .obds-slider-dialog-innerdiv
+  .obds-ami-enterto {
+  opacity: 1;
+}
+.obds-slider .obds-slider-dialog .obds-slider-dialog-innerdiv .obds-ami-leave {
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.obds-slider
+  .obds-slider-dialog
+  .obds-slider-dialog-innerdiv
+  .obds-ami-leavefrom {
+  opacity: 1;
+}
+.obds-slider
+  .obds-slider-dialog
+  .obds-slider-dialog-innerdiv
+  .obds-ami-leaveto {
+  opacity: 0;
+}
+.obds-slider
+  .obds-slider-dialog
+  .obds-slider-dialog-innerdiv
+  .obds-slider-dailog-overlay {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity));
+  --tw-bg-opacity: 0.25;
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.obds-slider .obds-slider-dialog .obds-silder-title {
+  margin: 0px !important;
+  padding: 0.5rem;
+}
+.obds-slider .obds-slider-dialog .obds-slider-bodystyle {
+  height: 0px;
+  flex: 1 1 0%;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+.obds-slider .slider {
+  position: fixed;
+  top: 0px;
+  bottom: 0px;
+  display: flex;
+  max-width: 100%;
+}
+.obds-slider .slider .obds-right {
+  right: 0px;
+  padding-left: 3.5rem;
+}
+.obds-slider .slider .obds-left {
+  left: 0px;
+  padding-right: 3.5rem;
+}
+.obds-slider .slider .obds-ami-eneter {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  transition-property:
+    color,
+    background-color,
+    border-color,
+    text-decoration-color,
+    fill,
+    stroke,
+    opacity,
+    box-shadow,
+    transform,
+    filter,
+    -webkit-backdrop-filter;
+  transition-property:
+    color, background-color, border-color, text-decoration-color, fill, stroke,
+    opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property:
+    color,
+    background-color,
+    border-color,
+    text-decoration-color,
+    fill,
+    stroke,
+    opacity,
+    box-shadow,
+    transform,
+    filter,
+    backdrop-filter,
+    -webkit-backdrop-filter;
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+@media (min-width: 640px) {
+  .obds-slider .slider .obds-ami-eneter {
+    transition-duration: 700ms;
+  }
+}
+.obds-slider .slider .obds-ami-eneter .enterFrom {
+  opacity: 0;
+}
+.obds-slider .slider .obds-ami-eneter .enterFrom .obds-enterfrom-right {
+  --tw-translate-x: 100%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-eneter .enterFrom .obds-enterfrom-left {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-enterto {
+  opacity: 1;
+}
+.obds-slider .slider .obds-ami-enterto .obds-enterfrom-right {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-enterto .obds-enterfrom-left {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-leave {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  transition-property:
+    color,
+    background-color,
+    border-color,
+    text-decoration-color,
+    fill,
+    stroke,
+    opacity,
+    box-shadow,
+    transform,
+    filter,
+    -webkit-backdrop-filter;
+  transition-property:
+    color, background-color, border-color, text-decoration-color, fill, stroke,
+    opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property:
+    color,
+    background-color,
+    border-color,
+    text-decoration-color,
+    fill,
+    stroke,
+    opacity,
+    box-shadow,
+    transform,
+    filter,
+    backdrop-filter,
+    -webkit-backdrop-filter;
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+@media (min-width: 640px) {
+  .obds-slider .slider .obds-ami-leave {
+    transition-duration: 700ms;
+  }
+}
+.obds-slider .slider .obds-ami-leavefrom {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  opacity: 1;
+}
+.obds-slider .slider .obds-ami-leavefrom .obds-leavefrom-right {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-leavefrom .obds-leavefrom-left {
+  --tw-translate-x: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-leaveto {
+  opacity: 0;
+}
+.obds-slider .slider .obds-ami-leaveto .obds-leaveto-right {
+  --tw-translate-x: 100%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-ami-leaveto .obds-leaveto-left {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y))
+    rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))
+    scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.obds-slider .slider .obds-slider-content {
+  position: relative;
+  width: 100vw;
+}
+.obds-slider .obds-sliderInnerDivStyle {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--base-bg-color) / var(--tw-bg-opacity));
+  --tw-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored:
+    0 20px 25px -5px var(--tw-shadow-color),
+    0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow:
+    var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000),
+    var(--tw-shadow);
+}
+.obds-slider .obds-slider-buttonstyle {
+  position: absolute;
+  top: 1.25rem;
+}
+.obds-slider .obds-slider-buttonstyle:hover {
+  --tw-text-opacity: 1 !important;
+  color: rgb(239 68 68 / var(--tw-text-opacity)) !important;
+}
+.obds-slider .obds-slider-buttonstyle .obds-right {
+  left: -3.5rem;
+}
+.obds-slider .obds-slider-buttonstyle .obds-left {
+  right: -3.5rem;
+}
+.obds-slider .obds-slider-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem;
+}

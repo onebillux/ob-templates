@@ -1,0 +1,86 @@
+.disabledBtn {
+  background-image: linear-gradient(
+    135deg,
+    #ffffff25 10%,
+    #0000 0,
+    #0000 50%,
+    #ffffff80 0,
+    #ffffff90 60%,
+    #0000 0,
+    #0000
+  );
+  background-size: 7.07px 7.07px; /* The value is equal to the height and width */
+}
+
+.ob-btn {
+  @apply flex h-8 items-center justify-center rounded-md px-4 py-1.5 text-base text-white shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/60 disabled:cursor-not-allowed disabled:text-opacity-70;
+  svg {
+    @apply h-5 w-5 flex-none flex-grow-0;
+  }
+  &:has(svg) {
+    @apply gap-0.5;
+  }
+}
+
+.ob-btn-primary {
+  @extend .ob-btn;
+  @apply min-w-[70px] bg-primary bg-gradient-to-b from-transparent to-black/20 shadow-md shadow-primary/50 transition-all duration-300 hover:enabled:shadow-lg hover:enabled:shadow-primary/80 hover:enabled:brightness-105;
+  .soft {
+    @apply bg-primary/30;
+  }
+  &:disabled {
+    @apply text-gray-200 grayscale;
+    @extend .disabledBtn;
+  }
+}
+
+.ob-btn-black {
+  @extend .ob-btn;
+  @apply bg-gray-700 bg-gradient-to-b from-transparent to-black/20 shadow-md shadow-gray-700/50 transition-all duration-300 hover:enabled:shadow-lg hover:enabled:shadow-gray-700/80 hover:enabled:brightness-105;
+  .soft {
+    @apply bg-primary/30;
+  }
+  &:disabled {
+    @apply opacity-80 grayscale;
+    @extend .disabledBtn;
+  }
+}
+
+.ob-btn-secondary {
+  @extend .ob-btn;
+  @apply bg-black/5 text-gray-900 shadow-inner-small hover:enabled:bg-black-5 hover:enabled:shadow-inner;
+}
+.ob-btn-neum {
+  @extend .ob-btn;
+  @apply border border-gray-300 bg-surface-primary text-gray-900 transition-all hover:enabled:border-primary/50 hover:enabled:bg-primary/5 hover:enabled:text-primary hover:enabled:shadow-neum-hover disabled:shadow-none;
+  box-shadow:
+    3px 3px 6px #b8b9be,
+    -3px -3px 6px #fff;
+  &:disabled {
+    @apply bg-black-10 text-gray-600;
+    @extend .disabledBtn;
+  }
+}
+
+.ob-btn-danger {
+  @extend .ob-btn;
+  @apply bg-red-700 hover:enabled:bg-red-800 disabled:cursor-not-allowed disabled:opacity-75;
+}
+
+.ob-btn-link {
+  @extend .ob-btn;
+  @apply border-none bg-transparent p-0 text-sky-700 shadow-none hover:enabled:underline disabled:text-gray-400;
+}
+
+.ob-link {
+  @apply text-blue-700 hover:cursor-pointer hover:underline;
+}
+
+.ob-btn-small {
+  @apply px-2.5 py-1 text-xs;
+}
+
+.redirect-layout {
+  @extend .ob-btn-neum;
+  @apply gap-2 px-2;
+}

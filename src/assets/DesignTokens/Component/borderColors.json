@@ -1,0 +1,40 @@
+{
+  "InputBorderColor": "rgb(var(--input-border-color)/<alpha-value>)",
+
+  "base-light": "rgb(var(--base-light-100)/<alpha-value>)",
+  "base-light-80": "rgba(var(--base-light-100)/0.8)",
+  "base-light-20": "rgba(var(--base-light-100)/0.2)",
+  "base-light-10": "rgba(var(--base-light-100)/0.1)",
+  "base-light-5": "rgba(var(--base-light-100)/0.05)",
+
+  "base-mode1": "rgb(var(--base-mode1-100)/<alpha-value>)",
+  "base-mode1-80": "rgba(var(--base-mode1-100)/0.8)",
+  "base-mode1-20": "rgba(var(--base-mode1-100)/0.2)",
+  "base-mode1-10": "rgba(var(--base-mode1-100)/0.1)",
+  "base-mode1-5": "rgba(var(--base-mode1-100)/0.05)",
+
+  "base-mode2": "rgb(var(--base-mode2-100)/<alpha-value>)",
+  "base-mode2-80": "rgba(var(--base-mode2-100)/0.8)",
+  "base-mode2-20": "rgba(var(--base-mode2-100)/0.2)",
+  "base-mode2-10": "rgba(var(--base-mode2-100)/0.1)",
+  "base-mode2-5": "rgba(var(--base-mode2-100)/0.05)",
+
+  "Green": "rgb(var(--green)/<alpha-value>)",
+  "Red": "rgb(var(--red)/<alpha-value>)",
+  "Orange": "rgb(var(--orange)/<alpha-value>)",
+  "Gray": "rgb(var(--gray)/<alpha-value>)",
+
+  "white": "rgb(var(--white)/<alpha-value>)",
+  "white-85": "rgba(var(--white)/0.85)",
+  "white-75": "rgba(var(--white)/0.75)",
+  "white-50": "rgba(var(--white)/0.5)",
+  "white-25": "rgba(var(--white)/0.25)",
+  "white-10": "rgba(var(--white)/0.1)",
+
+  "black": "rgb(var(--black)/<alpha-value>)",
+  "black-75": "rgba(var(--black)/0.75)",
+  "black-50": "rgba(var(--black)/0.5)",
+  "black-25": "rgba(var(--black)/0.25)",
+  "black-10": "rgba(var(--black)/0.1)",
+  "black-5": "rgba(var(--black)/0.05)"
+}

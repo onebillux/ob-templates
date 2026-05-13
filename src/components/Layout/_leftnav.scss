@@ -1,0 +1,70 @@
+.left-nav {
+  @apply fixed z-10 flex w-12 flex-col overflow-hidden rounded-xl border border-transparent bg-surface-primary px-2 backdrop-blur-xl;
+  margin: 5px;
+  height: 98.8vh;
+  transition: all 0.4s ease-in-out;
+  &:hover {
+    @apply z-30 w-64 overflow-auto border-primary/60 bg-primary/10;
+    box-shadow: 3px 0 5px #9999994a;
+    .menu-label {
+      @apply block opacity-100;
+    }
+    .ob-active-menu {
+      @apply w-auto transition-none;
+      &.nav-item {
+        @apply pl-0;
+        button {
+          @apply scale-x-110 animate-zoomOut brightness-50;
+        }
+      }
+      &:hover {
+        @apply cursor-default bg-primary/40 pl-0;
+      }
+    }
+  }
+  .menu-label {
+    @apply whitespace-nowrap font-semibold opacity-0;
+    transition: all 0.4s ease;
+  }
+
+  .navbar {
+    @apply sticky top-0 flex h-screen flex-col;
+    .menubar {
+      @apply ml-2 mt-3 flex h-full flex-1 flex-col;
+    }
+  }
+
+  .nav-item {
+    @apply flex cursor-pointer items-center rounded-full ring-primary/10 transition-all hover:bg-primary/25 hover:shadow-inner-small hover:ring-4;
+    &:hover {
+      @apply pl-3;
+      button {
+        @apply brightness-50;
+      }
+    }
+  }
+
+  .inner-nav {
+    @apply flex w-full flex-col;
+  }
+}
+.ob-hovercard-item {
+  @apply cursor-pointer rounded-full px-3 py-2 transition-all hover:bg-white/20 hover:shadow-inner-small focus:bg-white/20 focus:shadow-inner-small focus:outline-none;
+}
+
+.ob-active-menu {
+  // @apply flex items-center pl-1 rounded-full bg-primary/25 shadow-inner-small ring-4 ring-primary/10;
+  @apply -ml-2 flex h-8 w-8 items-center rounded-full bg-primary/40 shadow-inner-small ring-4 ring-primary/10;
+
+  svg {
+    @apply ml-2 brightness-50;
+  }
+}
+
+.ob-active-submenu {
+  @apply cursor-pointer rounded-full bg-white-85 px-3 py-2 text-black shadow-inner-small transition-all focus:bg-white/20 focus:outline-none;
+}
+
+.ob-active-menu-heading {
+  @apply rounded bg-gray-900/50 p-3 pl-3;
+}

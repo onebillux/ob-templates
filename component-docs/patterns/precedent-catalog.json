@@ -1,0 +1,286 @@
+{
+  "$schema_note": "Signature-keyed index of reusable patterns for the Generate agent §1d-reuse and §1.5e. Candidates are scored against these signatures (see scripts/validators/precedent.js).",
+  "module": "pricing-studio",
+  "catalog_version": 1,
+  "source_doc": "component-docs/patterns/feature-precedent-reuse.md",
+  "signature_bucket_definitions": {
+    "gap_bucket": {
+      "none": 0,
+      "xs": [1, 4],
+      "sm": [5, 8],
+      "md": [9, 16],
+      "lg": [17, 24],
+      "xl": [25, 9999]
+    },
+    "padding_bucket": {
+      "none": 0,
+      "xs": [1, 4],
+      "sm": [5, 8],
+      "md": [9, 16],
+      "lg": [17, 24],
+      "xl": [25, 9999]
+    },
+    "radius_map": {
+      "none": 0,
+      "radius.sm": 4,
+      "radius.md": 8,
+      "radius.lg": 12,
+      "radius.xl": 16,
+      "radius.full": 9999
+    }
+  },
+  "scoring": {
+    "start": 1.0,
+    "penalty_per_mismatched_token": 0.1,
+    "penalty_per_mismatched_chrome": 0.1,
+    "penalty_per_mismatched_wrapper": 0.2,
+    "penalty_per_mismatched_layout_axis": 0.3,
+    "decision_thresholds": {
+      "import_as_is": 0.8,
+      "pattern_mirror": 0.5
+    }
+  },
+  "entries": [
+    {
+      "catalog_id": "rule-card-shell",
+      "role": "card",
+      "description": "White rounded card with soft outer shadow — header + body + action footer composition. Repeatable container for rule-like feature content.",
+      "signature": {
+        "obds_wrappers": ["ObCard"],
+        "layout": {
+          "direction": "column",
+          "gap_bucket": "md",
+          "padding_bucket": "md"
+        },
+        "chrome": {
+          "border": "1px solid token.border-subtle",
+          "radius": "radius.md",
+          "shadow": "shadow-drop-small"
+        },
+        "tokens": { "surface": "bg-surface-primary", "text": "text-color-base" }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "54-176",
+          "role": "composition"
+        },
+        {
+          "file": "src/pricing/pages/Rules/common/Ruleview.scss",
+          "selectors": [".rule-combination", ".ruleItems .ruleLine"],
+          "role": "scss-import"
+        }
+      ],
+      "reuse_modes_supported": [
+        "import-as-is",
+        "pattern-mirror",
+        "pattern-extend"
+      ],
+      "common_deltas": [
+        {
+          "delta": "rounded-xl instead of rounded",
+          "evidence_hint": "Figma radius ~12px"
+        },
+        {
+          "delta": "border-0 (shadow-only)",
+          "evidence_hint": "No visible 1px line at 2× zoom"
+        },
+        {
+          "delta": "shadow-drop instead of -small",
+          "evidence_hint": "Larger cast shadow in Figma"
+        }
+      ],
+      "grep_query": "rounded.*bg-surface-primary.*shadow-drop"
+    },
+    {
+      "catalog_id": "drag-handle-9dot",
+      "role": "control",
+      "description": "3×3 grid drag grip, anchored at the start of a reorderable row header. Cursor grab/grabbing.",
+      "signature": {
+        "obds_wrappers": [],
+        "layout": {
+          "direction": "row",
+          "gap_bucket": "xs",
+          "padding_bucket": "none"
+        },
+        "chrome": { "cursor": "grab", "border": "none", "radius": "none" },
+        "tokens": { "surface": "transparent", "text": "text-color-subtle" }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "20-33",
+          "role": "inline-svg"
+        }
+      ],
+      "reuse_modes_supported": ["import-as-is", "pattern-mirror"],
+      "forbidden_alternatives": [
+        "EllipsisVerticalIcon",
+        "GripVerticalIcon",
+        "new __grip BEM"
+      ],
+      "grep_query": "sortableHandle|cursor-grab active:cursor-grabbing"
+    },
+    {
+      "catalog_id": "action-pill-divider",
+      "role": "divider",
+      "description": "Pill label floating above a horizontal section divider inside a card. Absolute-positioned, rounded-full, shadow-inner.",
+      "signature": {
+        "obds_wrappers": [],
+        "layout": {
+          "direction": "row",
+          "gap_bucket": "none",
+          "padding_bucket": "xs"
+        },
+        "chrome": {
+          "position": "absolute -top-3 left-3",
+          "radius": "radius.full",
+          "shadow": "shadow-inner-small"
+        },
+        "tokens": {
+          "surface": "bg-surface-primary / bg-black-5",
+          "text": "text-color-base"
+        }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "165-170",
+          "role": "pill-light"
+        },
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "347-351",
+          "role": "pill-dark-default"
+        }
+      ],
+      "reuse_modes_supported": ["pattern-mirror"],
+      "variants": [
+        {
+          "id": "default-dark",
+          "token_overrides": { "surface": "bg-black-75", "text": "text-white" }
+        }
+      ],
+      "forbidden_alternatives": [
+        "new __action-divider BEM",
+        "new __action-pill BEM"
+      ],
+      "grep_query": "absolute -top-3 left-3 rounded-full"
+    },
+    {
+      "catalog_id": "or-separator",
+      "role": "divider",
+      "description": "Horizontal rule with a centered OR label sitting on top of it.",
+      "signature": {
+        "obds_wrappers": [],
+        "layout": {
+          "direction": "row",
+          "gap_bucket": "none",
+          "padding_bucket": "sm"
+        },
+        "chrome": {
+          "rule": "border-t border-gray-300",
+          "label_position": "centered-on-rule"
+        },
+        "tokens": {
+          "surface": "bg-surface-primary",
+          "text": "text-color-base",
+          "weight": "font-semibold",
+          "size": "text-xs"
+        }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "291-305"
+        }
+      ],
+      "reuse_modes_supported": ["pattern-mirror"],
+      "i18n_keys_required": ["_OR_"],
+      "grep_query": "_OR_.*bg-surface-primary"
+    },
+    {
+      "catalog_id": "icon-button-neum",
+      "role": "control",
+      "description": "Small circular OBDS button containing a module-native icon glyph. Usually grouped on the right of a card header.",
+      "signature": {
+        "obds_wrappers": ["ObButton"],
+        "layout": {
+          "direction": "row",
+          "gap_bucket": "xs",
+          "padding_bucket": "xs"
+        },
+        "chrome": {
+          "variant": "neum",
+          "size": "small",
+          "radius": "radius.full",
+          "extra_classes": "scale-90 !rounded-full !p-2"
+        },
+        "tokens": { "icon_source": "@/components/obIcons" }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "99-155"
+        }
+      ],
+      "reuse_modes_supported": ["pattern-mirror"],
+      "icon_map": {
+        "edit": { "use": "OBEditIcon", "not": "PencilSquareIcon" },
+        "duplicate": { "use": "OBCloneIcon", "not": "DocumentDuplicateIcon" },
+        "trash": { "use": "OBTrashIcon", "not": "TrashIcon" },
+        "add": { "use": "OBPlusIcon", "not": "PlusIcon" }
+      },
+      "destructive_variant": { "extra_classes": "stroke-red-600" },
+      "forbidden_alternatives": [
+        "native <button> with hand-rolled border/padding",
+        "Heroicon wrapped in custom button"
+      ],
+      "grep_query": "!rounded-full !p-2.*variant=.neum."
+    },
+    {
+      "catalog_id": "tree-pipe-hierarchy",
+      "role": "layout",
+      "description": "Vertical pipe on the left of nested criteria rows + dashed horizontal connectors into action rows. Used for hierarchy / criteria grouping.",
+      "signature": {
+        "obds_wrappers": [],
+        "layout": { "direction": "column", "indent_source": "border-left" },
+        "chrome": {
+          "border_left": "1px solid token.border-subtle",
+          "dash_pattern": "border-dashed"
+        },
+        "tokens": { "text": "text-color-base" }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/common/Ruleview.scss",
+          "selectors": [".rule-combination", ".ruleItems .ruleLine"],
+          "role": "scss-import"
+        }
+      ],
+      "reuse_modes_supported": ["import-as-is"],
+      "simpler_variant": {
+        "classes": "border-l border-gray-400 pl-3",
+        "when": "single-level indentation only"
+      },
+      "grep_query": "rule-combination|ruleLine"
+    },
+    {
+      "catalog_id": "default-rule-dark-pill",
+      "role": "label",
+      "description": "Dark-fill variant of the action-pill-divider, used for Default / Else blocks.",
+      "extends": "action-pill-divider",
+      "signature_overrides": {
+        "tokens": { "surface": "bg-black-75", "text": "text-white" }
+      },
+      "source_files": [
+        {
+          "file": "src/pricing/pages/Rules/RuleReadViewDragable.jsx",
+          "lines": "347-351"
+        }
+      ],
+      "reuse_modes_supported": ["pattern-mirror"],
+      "grep_query": "bg-black-75 text-white.*rounded-full"
+    }
+  ]
+}

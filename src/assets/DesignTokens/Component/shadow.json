@@ -1,0 +1,11 @@
+{
+  "input": "var(--input-shadow)",
+
+  "drop": "var(--drop-shadow-medium)",
+  "drop-small": "var(--drop-shadow-small)",
+  "drop-large": "var(--drop-shadow-large)",
+
+  "inner": "var(--inner-shadow-medium)",
+  "inner-small": "var(--inner-shadow-small)",
+  "inner-large": "var(--inner-shadow-large)"
+}

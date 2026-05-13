@@ -1,0 +1,5 @@
+@import url('../Common/common.scss');
+
+.group-input-base {
+  @apply block w-full rounded-md border-0 bg-transparent py-2 pl-4 pr-3 text-gray-800 outline-none placeholder:text-gray-400 focus:ring-0;
+}

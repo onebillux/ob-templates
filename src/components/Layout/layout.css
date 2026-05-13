@@ -1,0 +1,73 @@
+.ob-layout {
+  @apply relative flex h-full flex-1 flex-col rounded-lg bg-surface-primary;
+  box-shadow:
+    0px 5px 6px -2px rgb(30 30 40 / 30%),
+    0 0px 2px 0px rgb(30 30 40 / 20%);
+}
+.ob-tab-group {
+  @apply flex h-full flex-1 flex-col rounded-lg;
+}
+
+.ob-tab {
+  @apply focus-within:outline-none disabled:cursor-not-allowed;
+}
+.ob-tab-active {
+  @apply relative;
+}
+
+.ob-tab-title {
+  @apply flex items-center whitespace-nowrap rounded-t-md px-3 pb-1 text-base font-medium;
+}
+.ob-tab-title-active {
+  box-shadow:
+    inset 2px 1px rgba(0, 0, 0, 0.8),
+    inset -1px -1px 0px rgba(255, 255, 255, 0.5);
+  @apply z-10 flex rounded-full bg-black-50 text-white;
+}
+.ob-tab-title-inactive {
+  @apply text-white;
+}
+
+.ob-tab-list {
+  @apply relative flex justify-center px-5;
+}
+
+.ob-tab-panels {
+  @apply flex h-full flex-1 flex-col rounded-b-lg rounded-t-lg lg:rounded-t-none;
+}
+
+.ob-sub-tab {
+  @apply px-3 py-3 text-center leading-5 ring-opacity-60 focus:outline-2 focus:outline-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/30 disabled:cursor-not-allowed;
+}
+.ob-sub-tab-active {
+  @apply border-b-2 border-primary text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/30;
+}
+.ob-sub-tab-inactive {
+  @apply border-b-2 border-gray-400 border-transparent text-gray-800 hover:text-gray-900;
+}
+
+.ob-sub-tab-list {
+  @apply flex items-end p-3;
+}
+
+.ob-neo-tab {
+  @apply w-fit rounded-full border px-3 py-2 text-gray-700 transition-all duration-300 ease-in-out;
+}
+.ob-neo-tab-active {
+  @apply border-white bg-white/60 shadow-md;
+}
+.ob-neo-tab-inactive {
+  @apply hover:shadow-md hover:contrast-200;
+}
+
+.ob-neo-tab-list {
+  @apply flex w-fit gap-3 rounded-full bg-black/5 p-2 shadow-inner-small;
+}
+
+.filter-sticky .ob-sub-tab-list {
+  @apply sticky top-0 z-10 bg-surface-primary shadow;
+}
+
+.ob-tab-panel {
+  @apply h-full flex-1;
+}

@@ -1,0 +1,45 @@
+<svg width="512" height="480" viewBox="0 0 512 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_970_40984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="16" y="0" width="480" height="480">
+<rect width="480" height="480" transform="translate(16)" fill="url(#paint0_radial_970_40984)"/>
+</mask>
+<g mask="url(#mask0_970_40984)">
+<circle cx="256" cy="240" r="47.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="79.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="111.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="143.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="143.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="175.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="207.5" stroke="#EAECF0"/>
+<circle cx="256" cy="240" r="239.5" stroke="#EAECF0"/>
+</g>
+<rect x="204" y="188" width="104" height="104" rx="52" fill="url(#paint1_linear_970_40984)"/>
+<g filter="url(#filter0_dd_970_40984)">
+<path d="M240 224C240 221.791 241.791 220 244 220H260L272 232V256C272 258.209 270.209 260 268 260H244C241.791 260 240 258.209 240 256V224Z" fill="#98A2B3"/>
+<path opacity="0.3" d="M260 220L272 232H264C261.791 232 260 230.209 260 228V220Z" fill="white"/>
+<path d="M256.667 240.667L255.924 239.179C255.71 238.751 255.603 238.537 255.443 238.381C255.302 238.242 255.132 238.137 254.945 238.073C254.733 238 254.494 238 254.016 238H251.467C250.721 238 250.347 238 250.062 238.145C249.811 238.273 249.607 238.477 249.479 238.728C249.334 239.013 249.334 239.387 249.334 240.133V240.667M249.334 240.667H259.467C260.587 240.667 261.147 240.667 261.575 240.885C261.952 241.076 262.258 241.382 262.449 241.759C262.667 242.187 262.667 242.747 262.667 243.867V246.8C262.667 247.92 262.667 248.48 262.449 248.908C262.258 249.284 261.952 249.59 261.575 249.782C261.147 250 260.587 250 259.467 250H252.534C251.414 250 250.854 250 250.426 249.782C250.05 249.59 249.744 249.284 249.552 248.908C249.334 248.48 249.334 247.92 249.334 246.8V240.667Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_dd_970_40984" x="233" y="218" width="46" height="46" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.06 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_970_40984"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_970_40984" result="effect2_dropShadow_970_40984"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_970_40984" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_970_40984" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 240) rotate(90) scale(240 240)">
+<stop/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_970_40984" x1="256" y1="188" x2="256" y2="292" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9FAFB"/>
+<stop offset="1" stop-color="#EDF0F3"/>
+</linearGradient>
+</defs>
+</svg>

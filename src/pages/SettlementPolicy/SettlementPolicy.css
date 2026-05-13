@@ -1,0 +1,231 @@
+/* AI-ASSISTED: Cursor */
+/* PROMPT: Figma orange bar — inline Tailwind @apply (no @apply branding-strip; class is global SCSS, breaks Vite/PostCSS build) */
+/* ACCEPTED-BY: shibu */
+
+.settlementPolicyPage {
+  position: relative;
+}
+
+/* Figma: orange strip — back left, centered white title pill (same tokens as global .branding-strip; no @apply branding-strip — that class lives in SCSS outside Tailwind) */
+.settlementPolicy-figma-orange-bar {
+  @apply relative flex min-h-[3rem] max-h-none items-center justify-between rounded-t-lg bg-primary bg-gradient-to-b from-transparent to-black/20 px-3 py-2;
+}
+
+.settlementPolicy-figma-orange-bar__back {
+  @apply z-10 flex shrink-0 items-center gap-1 text-white hover:text-white/90;
+}
+
+.settlementPolicy-figma-title-pill {
+  @apply absolute left-1/2 top-1/2 z-[1] m-0 max-w-[70%] -translate-x-1/2 -translate-y-1/2 truncate rounded-full bg-white px-4 py-1.5 text-center text-sm font-semibold leading-tight text-gray-900 shadow-sm;
+}
+
+.settlementPolicy-figma-orange-bar__spacer {
+  width: 4.5rem;
+  flex-shrink: 0;
+}
+
+/* Figma: light gray row — Partner/Agent left, Help + Create right */
+.settlementPolicy-figma-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  border-bottom: 1px solid rgb(var(--input-border-color));
+  background-color: rgb(var(--primary-bg));
+}
+
+.settlementPolicy-figma-toolbar__tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+}
+
+.settlementPolicy-figma-toolbar__actions {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem 0.5rem;
+}
+
+.settlementPolicy-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.settlementPolicy-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.settlementPolicy-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.settlementPolicy-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 24px 96px;
+}
+
+.settlementPolicy-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.settlementPolicy-form-card__title {
+  font-weight: 600;
+  font-size: 16px;
+  border-bottom: 1px solid rgb(var(--input-border-color));
+  padding-bottom: 8px;
+}
+
+.settlementPolicy-section-heading {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.settlementPolicy-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.settlementPolicy-form-grid-2-with-unit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.settlementPolicy-input-with-unit {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 8px;
+  align-items: end;
+}
+
+.settlementPolicy-advanced-toggle {
+  background: none;
+  border: none;
+  color: rgb(var(--link));
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+}
+
+.settlementPolicy-advanced-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settlementPolicy-toggle-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 12px 0;
+  border-top: 1px solid rgb(var(--input-border-color));
+}
+
+.settlementPolicy-toggle-row--with-fields {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.settlementPolicy-toggle-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.settlementPolicy-toggle-text__label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.settlementPolicy-toggle-text__supporting {
+  font-size: 12px;
+  color: rgb(var(--text-base));
+}
+
+.settlementPolicy-toggle-control {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.settlementPolicy-table-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settlementPolicy-badge--blue {
+  background-color: rgba(0, 51, 153, 0.08);
+  color: rgb(var(--link));
+  border: 1px solid rgba(0, 51, 153, 0.16);
+  border-radius: 9999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.settlementPolicy-badge--green {
+  background-color: rgba(22, 163, 74, 0.1);
+  color: rgb(22, 101, 52);
+  border: 1px solid rgba(22, 163, 74, 0.2);
+  border-radius: 9999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.settlementPolicy-position-pill {
+  color: rgb(var(--primaryThemeColor));
+  font-weight: 600;
+}
+
+.settlementPolicy-applicability-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.settlementPolicy-applicability-row__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.settlementPolicy-applicability-row__action {
+  background: none;
+  border: none;
+  color: rgb(var(--link));
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.settlementPolicy-applicability-row__hint {
+  font-size: 12px;
+  color: rgb(var(--text-base));
+}

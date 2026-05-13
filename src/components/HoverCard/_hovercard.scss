@@ -1,0 +1,6 @@
+.ob-hovercard-root {
+  @apply top-10 cursor-pointer;
+}
+.ob-hovercard-content {
+  @apply z-20 min-w-[220px] rounded-lg border bg-black/90 text-white shadow-inner-small drop-shadow-2xl will-change-[opacity,transform] data-[side=right]:animate-slideLeftAndFade;
+}

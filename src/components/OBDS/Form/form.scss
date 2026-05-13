@@ -1,0 +1,262 @@
+@import url(../Common/reactSelect.scss);
+.disabledInput {
+  @apply cursor-not-allowed border border-gray-400/60 bg-black-10 text-gray-800 shadow-none;
+  background-image: linear-gradient(
+    135deg,
+    #6b728025 10%,
+    #0000 0,
+    #0000 50%,
+    #6b728050 0,
+    #6b728025 60%,
+    #0000 0,
+    #0000
+  );
+  background-size: 6px 6px; /* The value is equal to the height and width */
+}
+
+.parent-root {
+  @apply relative w-full outline-none transition-all duration-75 ease-in-out;
+  &.parent-root-out {
+    &.parent-root-disabled {
+      .ob-form-wrapper {
+        @extend .disabledInput;
+        [class|='ob-form-controls'] {
+          @apply shadow-none;
+        }
+      }
+    }
+  }
+  &.parent-root-in {
+    /*  Root In  */
+    &.parent-root-disabled {
+      .ob-form-wrapper {
+        @extend .disabledInput;
+      }
+      & > [class|='ob-form-controls'] {
+        @apply shadow-none;
+        @extend .disabledInput;
+      }
+    }
+  }
+  &.parent-root-disabled {
+    [class|='ob-form-controls'] {
+      @apply pointer-events-none cursor-not-allowed bg-black-10;
+    }
+  }
+  .ob-form-wrapper {
+    @apply flex items-center rounded-md;
+  }
+  .ob-form-label {
+    @apply text-gray-700;
+  }
+}
+
+// .parent-root-in .ob-form-wrapper,
+// .parent-root-out .ob-form-wrapper {
+//   @apply rounded-md;
+// }
+
+.ob-form-wrapper .ob-form-wrapper {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.parent-root-out
+  .ob-form-wrapper
+  [class|='ob-form-controls']:not(:first-child) {
+  @apply rounded-l-none border-l-0;
+}
+.parent-root-out .ob-form-wrapper [class|='ob-form-controls']:not(:last-child) {
+  @apply rounded-r-none border-r-0;
+}
+
+.parent-root-in .ob-group-append,
+.parent-root-in .ob-group-prepend {
+  @apply flex items-center self-stretch;
+}
+.parent-root-in .ob-group-prepend {
+  @apply rounded-l-md pl-3;
+}
+.parent-root-in .ob-group-append {
+  @apply rounded-r-md pr-3;
+}
+.parent-root-out .ob-group-append,
+.parent-root-out .ob-group-prepend {
+  @apply flex items-center self-stretch bg-black/5 px-2;
+}
+
+.parent-root-out .ob-group-prepend {
+  @apply rounded-l-md;
+}
+.parent-root-out .ob-group-append {
+  @apply rounded-r-md;
+}
+
+.required-field {
+  @apply ml-0.5 text-red-600;
+}
+
+.help-message {
+  @apply mt-1 text-gray-500;
+}
+.error-message {
+  @apply mt-1 text-red-500;
+}
+
+//rich text editor
+.parent-root-in .mce-content-body,
+.parent-root-out .mce-content-body {
+  @apply rounded-md bg-black/5 font-normal shadow-input focus:bg-primary/5 focus:shadow-input-hover;
+}
+.parent-root-disabled.parent-root-in .mce-content-body,
+.parent-root-disabled.parent-root-out .mce-content-body {
+  @apply pointer-events-none border border-gray-300/60 bg-black-10 shadow-none;
+  @extend .disabledInput;
+}
+.parent-root-error .mce-content-body {
+  @apply bg-red-50;
+}
+.parent-root .tox-tinymce {
+  border: none !important;
+  padding: 5px 2.5px;
+}
+.tox .tox-editor-container {
+  @apply shadow-drop;
+}
+
+.tox .tox-toolbar,
+.tox .tox-toolbar__overflow,
+.tox .tox-toolbar__primary {
+  background-color: rgb(var(--primary-bg)) !important;
+}
+.tox.tox-tinymce-inline .tox-editor-header {
+  border-radius: 0 !important;
+}
+
+.parent-root-disabled .ob-group-append,
+.parent-root-disabled .ob-group-prepend {
+  @apply border-y-0;
+}
+.parent-root-disabled.parent-root-out .ob-group-append {
+  @apply border-r-0;
+}
+.parent-root-disabled.parent-root-out .ob-group-prepend {
+  @apply border-l-0;
+}
+
+.parent-root-in .ob-form-wrapper {
+  @apply h-[2.2rem] w-full appearance-none rounded-md border-0 bg-black/5 text-base font-normal leading-tight text-gray-800 shadow-input outline-none transition-all duration-75 ease-in-out focus-within:bg-primary/5 focus-within:shadow-input-hover;
+}
+.parent-root-error .ob-form-wrapper {
+  @apply bg-red-50;
+}
+.ob-form-controls-all {
+  @apply inline-block w-full appearance-none rounded-md border-0 px-3 py-2 text-base font-normal leading-tight text-gray-800 outline-none ring-0 transition-all duration-75 ease-in-out;
+}
+.parent-root-in .ob-form-wrapper [class|='ob-form-controls'] {
+  @apply bg-transparent;
+}
+
+// for direct children (input, select)
+.parent-root-in > [class|='ob-form-controls'] {
+  @apply h-[2.2rem] bg-black/5 shadow-input focus:bg-primary/5 focus:shadow-input-hover;
+}
+
+//input
+.parent-root-in .ob-form-controls-input {
+  @apply ob-form-controls-all rounded-md;
+}
+.parent-root-out .ob-form-controls-input {
+  @apply ob-form-controls-all h-[2.2rem] bg-black/5 shadow-input focus:shadow-input-hover;
+}
+.parent-root-error > .ob-form-controls-input {
+  @apply bg-red-50;
+}
+
+//select
+.ob-form-controls-select {
+  @apply bg-black-5;
+}
+.parent-root-in .ob-form-controls-select {
+  @apply ob-form-controls-all rounded-md;
+}
+.parent-root-out .ob-form-controls-select {
+  @apply ob-form-controls-all h-[2.2rem] bg-black/5 shadow-input focus:shadow-input-hover;
+}
+.parent-root-error > .ob-form-controls-select {
+  @apply bg-red-50;
+}
+//textarea
+.parent-root-in .ob-form-controls-textarea {
+  @apply inline-block min-h-[6rem] w-full appearance-none rounded-md border-0 bg-black/5 p-4 text-base leading-tight text-[#44476a] shadow-input outline-none ring-0 transition-all duration-75 ease-in-out focus:shadow-input-hover;
+}
+.parent-root-out .ob-form-controls-textarea {
+  @apply bg-black/5 text-base shadow-input;
+}
+.parent-root-error .ob-form-controls-textarea {
+  @apply bg-red-50;
+}
+
+// flatpickr
+.parent-root-in .flatpickr-wrapper,
+.parent-root-out .flatpickr-wrapper {
+  @apply w-full font-normal;
+}
+.parent-root-in .flatpickr-wrapper > input,
+.parent-root-in input.flatpickr-input {
+  @apply ob-form-controls-all rounded-md font-normal;
+}
+.parent-root-in > .ob-form-wrapper > .flatpickr-wrapper > input,
+.parent-root-in > .ob-form-wrapper > input.flatpickr-input {
+  @apply bg-transparent shadow-none focus:shadow-none;
+}
+
+.parent-root-in > .flatpickr-wrapper > input,
+.parent-root-in input.flatpickr-input {
+  @apply h-[2.2rem] shadow-input focus:shadow-input-hover;
+}
+
+.parent-root-out .flatpickr-wrapper > input,
+.parent-root-out input.flatpickr-input {
+  @apply ob-form-controls-all h-[2.2rem] bg-black/5 shadow-input focus:shadow-input-hover;
+}
+
+.ob-form-wrapper > .flatpickr-wrapper:not(:first-child) > input {
+  @apply rounded-l-none border-l-0;
+}
+
+.ob-form-wrapper > .flatpickr-wrapper:not(:last-child) > input {
+  @apply rounded-r-none border-r-0;
+}
+
+.flatpickr-calendar {
+  @apply shadow-inner-small backdrop-blur-2xl;
+  background: rgba(225, 230, 230, 0.3) !important;
+}
+
+span.flatpickr-day.selected {
+  @apply bg-primary bg-gradient-to-b from-transparent to-black/20 shadow-md shadow-primary/50 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/80 disabled:opacity-60;
+}
+
+select.flatpickr-monthDropdown-months {
+  background: transparent !important;
+  margin-right: 20px !important;
+}
+.parent-root .numInputWrapper {
+  @apply ob-group-append;
+}
+
+//disabled
+
+// .parent-root-disabled.parent-root-in > [class|='ob-form-controls'] {
+//   @apply shadow-none;
+//   @extend .disabledInput;
+// }
+
+.parent-root-disabled .flatpickr-wrapper {
+}
+
+.parent-root-disabled .flatpickr-wrapper > input {
+  @apply pointer-events-none bg-gray-200 text-gray-500/80 shadow-none;
+  @extend .disabledInput;
+}

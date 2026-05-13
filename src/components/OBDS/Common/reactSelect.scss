@@ -1,0 +1,172 @@
+.disabledInput {
+  @apply pointer-events-none cursor-not-allowed border border-gray-400/60 bg-black-10 text-gray-800 shadow-none;
+  background-image: linear-gradient(
+    135deg,
+    #6b728025 10%,
+    #0000 0,
+    #0000 50%,
+    #6b728080 0,
+    #6b728025 60%,
+    #0000 0,
+    #0000
+  );
+  background-size: 6px 6px; /* The value is equal to the height and width */
+}
+.parent-root .css-13cymwt-control,
+.parent-root .css-t3ipsp-control {
+  @apply min-h-8 border-none bg-transparent py-0.5 ring-0;
+}
+.parent-root .css-1xc3v61-indicatorContainer,
+.parent-root .css-15lsz6c-indicatorContainer {
+  @apply p-1.5 text-black/60;
+}
+.parent-root .css-1i837h3-ValueContainer2 {
+  @apply gap-2 px-2 py-2;
+}
+.parent-root .css-1p3m7a8-multiValue {
+  @apply inline-flex items-center rounded-full bg-surface-secondary px-2 py-1 text-gray-600 shadow-inner-small;
+}
+
+.parent-root .css-1y7rh0y-MultiValueGeneric2 {
+  @apply text-base;
+}
+.parent-root .css-1p3m7a8-multiValue .css-12a83d4-MultiValueRemove {
+  @apply flex-shrink-0 rounded-full;
+
+  svg {
+    @apply h-4 w-4;
+  }
+}
+.parent-root-out .css-b62m3t-container {
+  @apply w-full rounded-lg bg-black/5 px-1 font-normal shadow-input focus-within:bg-primary/5 focus-within:shadow-input-hover;
+}
+.parent-root-in .ob-form-wrapper .css-b62m3t-container {
+  @apply w-full px-1 font-normal;
+}
+.parent-root-error .ob-form-wrapper .css-b62m3t-container {
+  @apply rounded-md bg-red-50 shadow-input;
+}
+.parent-root-in .css-b62m3t-container {
+  @apply w-full rounded-lg bg-black/5 px-1;
+}
+
+.parent-root > .css-b62m3t-container {
+  @apply shadow-input focus-within:bg-primary/5 focus-within:shadow-input-hover;
+}
+.parent-root:not(.parent-root-disabled)
+  :not(.ob-form-wrapper)
+  .css-b62m3t-container {
+  @apply shadow-input focus-within:bg-primary/5 focus-within:shadow-input-hover;
+}
+
+.parent-root-error > .css-b62m3t-container {
+  @apply bg-red-50;
+}
+
+.ob-form-wrapper > [class*='css-b62m3t-container']:not(:last-child) {
+  @apply rounded-r-none border-r-0;
+}
+.ob-form-wrapper > [class*='css-b62m3t-container']:not(:first-child) {
+  @apply rounded-l-none border-l-0;
+}
+
+.parent-root-disabled.parent-root .css-16xfy0z-control,
+.parent-root-disabled.parent-root .css-t3ipsp-control,
+.parent-root-disabled.parent-root .css-13cymwt-control {
+  @apply rounded-lg border border-solid border-gray-300/60 bg-black-10;
+}
+.parent-root-disabled .css-1xc3v61-indicatorContainer,
+.parent-root-disabled .css-15lsz6c-indicatorContainer {
+  @apply text-gray-300;
+}
+
+.parent-root-disabled .css-b62m3t-container {
+  @apply pointer-events-none cursor-not-allowed shadow-none;
+  @extend .disabledInput;
+}
+
+.parent-root .css-1dimb5e-singleValue {
+  @apply py-1.5;
+}
+
+.input-multiple-create .css-4xgw5l-IndicatorsContainer2 {
+  display: none;
+}
+
+.parent-root .css-16xfy0z-control {
+  @apply min-h-8 cursor-not-allowed border-0 border-none bg-black-10;
+  @extend .disabledInput;
+}
+
+.parent-root-disabled .ob-form-wrapper .css-13cymwt-control {
+  @apply border-0 border-none border-transparent bg-transparent;
+}
+
+.parent-root-disabled .css-13cymwt-control {
+  @apply min-h-8 bg-transparent p-0 text-gray-300/60;
+}
+.parent-root-disabled .css-olqui2-singleValue,
+.parent-root-disabled .css-1dimb5e-singleValue {
+  @apply text-gray-800;
+}
+
+.parent-root {
+  .obds-react-select-nowrap__menu,
+  .obds-potal-menu__menu,
+  .css-1nmdiq5-menu {
+    @apply min-w-fit overflow-hidden rounded-md border border-black/20 bg-surface-secondary/30 text-gray-800 shadow-xl outline-none backdrop-blur;
+    transform: translate3d(-3px, 5px, 0px);
+    > div {
+      @apply break-words rounded-md bg-black/5 p-3;
+    }
+  }
+  .css-1jj59y3-MenuList2 {
+    @apply bg-white;
+  }
+  .css-nhbbvo-NoOptionsMessage2 {
+    @apply p-0;
+  }
+  .css-feonkk-Input2 {
+    grid-template-columns: min-content;
+  }
+
+  .css-10wo9uf-option,
+  .css-d7l1ni-option,
+  .css-tr4s17-option {
+    @apply p-2 outline-none;
+  }
+  .css-tr4s17-option {
+    @apply rounded-lg bg-black/90 text-white; // selected
+  }
+  .css-d7l1ni-option {
+    @apply cursor-pointer rounded-lg bg-primary/20 text-gray-800 outline-none transition-all hover:bg-primary/20 hover:text-gray-900 focus:bg-primary/20 focus:outline-none; // hover
+  }
+  .css-3iigni-container {
+    @apply pointer-events-auto;
+  }
+  .obds-react-select-nowrap {
+    &__menu-list {
+      @apply whitespace-nowrap;
+    }
+    &__single-value--is-disabled {
+      @apply text-gray-800;
+    }
+    &__option {
+      @apply p-2;
+    }
+  }
+  .css-art2ul-ValueContainer2,
+  .css-hlgwow {
+    @apply py-0;
+  }
+}
+
+.rtl-react-select .obds-react-select-nowrap__menu {
+  @apply right-0;
+}
+
+body > [class*='-MenuPortal2'],
+body > [class*='menu-portal'],
+body > [class*=' css-'] {
+  @apply z-20;
+}

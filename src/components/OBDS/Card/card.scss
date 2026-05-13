@@ -1,0 +1,14 @@
+.ob-card-common {
+  @apply border border-gray-300 bg-surface-primary;
+}
+.ob-card-small {
+  @apply ob-card-common;
+}
+
+.ob-card-medium {
+  @apply ob-card-common flex flex-col rounded-lg shadow-drop;
+}
+
+.priceplan-info-header {
+  @apply flex items-center justify-between border-b border-gray-300 bg-primary/10 p-3;
+}

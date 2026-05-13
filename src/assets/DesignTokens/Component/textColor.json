@@ -1,0 +1,18 @@
+{
+  "color-base": "rgb(var(--text-base)/<alpha-value>)",
+  "link": "rgb(var(--link)/<alpha-value>)",
+
+  "white": "rgb(var(--white)/<alpha-value>)",
+  "white-85": "rgba(var(--white)/0.85)",
+  "white-75": "rgba(var(--white)/0.75)",
+  "white-50": "rgba(var(--white)/0.5)",
+  "white-25": "rgba(var(--white)/0.25)",
+  "white-10": "rgba(var(--white)/0.1)",
+
+  "black": "rgb(var(--black)/<alpha-value>)",
+  "black-75": "rgba(var(--black)/0.75)",
+  "black-50": "rgba(var(--black)/0.5)",
+  "black-25": "rgba(var(--black)/0.25)",
+  "black-10": "rgba(var(--black)/0.1)",
+  "black-5": "rgba(var(--black)/0.05)"
+}

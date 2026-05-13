@@ -1,0 +1,70 @@
+/* Inorder to remove doamin registration warning from Editor. */
+.tox .tox-notification--in {
+  display: none !important;
+}
+
+.tox-statusbar {
+  padding-block: 15px !important;
+}
+.tox .tox-editor-header {
+  z-index: auto !important;
+}
+
+.spinner-animation {
+  @apply mr-2 h-8 w-8 animate-spin fill-blue-600 text-gray-200 dark:text-gray-600;
+}
+
+.mce-content-body {
+  @apply min-h-[100px] p-5 focus-within:outline-none;
+}
+
+.tox-fullscreen,
+.tox.tox-tinymce.tox-fullscreen {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 10000 !important;
+  transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body > .tox-fullscreen,
+html > .tox-fullscreen,
+body > .tox.tox-tinymce.tox-fullscreen,
+html > .tox.tox-tinymce.tox-fullscreen {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 10000 !important;
+  transform: none !important;
+}
+
+[class*='modal'],
+[class*='dialog'],
+[class*='overlay'] {
+  .tox-fullscreen,
+  .tox.tox-tinymce.tox-fullscreen {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 10000 !important;
+    transform: none !important;
+  }
+}
+.tox-button[title='Save'] {
+  background-color: rgb(var(--primaryThemeColor)) !important;
+  border-color: rgb(var(--primaryThemeColor)) !important ;
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/60;
+}
+.tox-button[title='Save'] {
+  background-color: rgb(var(--primaryThemeColor)) !important;
+  border-color: rgb(var(--primaryThemeColor)) !important ;
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/60;
+}

@@ -1,0 +1,35 @@
+.ob-switch {
+  @apply flex items-center gap-2;
+}
+.ob-toggle {
+  @apply relative box-border inline-flex h-[18px] w-10 shrink-0 cursor-pointer rounded-full;
+}
+.ob-toggle-active {
+  @apply border-2 border-green-500 bg-emerald-400 bg-gradient-to-r from-green-500 to-emerald-700 transition-transform ease-linear hover:border-emerald-600 disabled:border-green-500;
+  box-shadow: 1px 1px 3px #999;
+}
+
+.ob-toggle-inactive {
+  @apply border-2 border-gray-400 bg-white bg-gradient-to-r from-gray-300 to-transparent hover:border-gray-500 disabled:border-gray-400 disabled:bg-gray-300;
+}
+
+.ob-switch-active {
+  @apply translate-x-5 bg-white;
+}
+.ob-switch-inactive {
+  @apply translate-x-1 bg-gray-500;
+}
+.ob-toggle-switch {
+  @apply pointer-events-none inline-block h-3.5 w-3.5 translate-y-[0.1rem] rounded-full transition-transform ease-in-out;
+}
+.ob-toggle:disabled {
+  @apply cursor-not-allowed opacity-60 shadow-none;
+}
+
+.tippydropdown {
+  .tippy-content {
+    @apply w-[11rem] rounded-sm border border-[#e4e4e7] bg-white p-5 text-black space-y-2;
+
+    box-shadow: 0.2rem 0.325rem 0.25rem rgba(0, 0, 0, 0.075);
+  }
+}

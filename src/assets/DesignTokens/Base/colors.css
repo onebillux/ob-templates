@@ -1,0 +1,33 @@
+:root {
+  /* --white: 255 255 255;
+  --black: 18 18 18;
+  --base: 55 65 81;
+  --gray: 227 227 227;
+  --neo-bg-light: 229 223 224; */
+  --primary-bg: 239 243 246;
+
+  --text-base: 58 64 67;
+
+  --input-border-color: 209 217 230;
+
+  --secondary-bg: 209 217 230;
+
+  /* themes */
+  /* --base-light-100: 24 73 169;
+  --base-mode1-100: 240 82 35;
+  --base-mode2-100: 56 70 91;
+
+  --green: 76 163 13;
+
+  --red: 240 68 56;
+
+  --orange: 247 144 9;
+
+  --gray: 152 162 179; */
+
+  --link: 0 51 153;
+
+  --white: 255 255 255;
+
+  --black: 52 55 71;
+}

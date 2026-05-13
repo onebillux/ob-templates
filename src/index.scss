@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primaryThemeColor: 240 80 40;
+  --fontSize: 0.9rem;
+}
+
+body {
+  -webkit-font-smoothing: subpixel-antialiased;
+}
+
+#content-section > div {
+  transition: all 0.4s ease-in-out;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: var(--fontSize);
+}
+
+body,
+body > *,
+html {
+  @apply text-color-base;
+}
+
+.branding-strip {
+  @apply max-h-[2.8rem] min-h-[2.5rem] rounded-t-lg bg-primary bg-gradient-to-b from-transparent to-black/20;
+}
+.section-header {
+  @apply flex items-center justify-between gap-4 border-b border-gray-300 py-3;
+}
+.heading {
+  @apply text-base font-normal text-primary brightness-[.4];
+}
+
+
+.main-content-panel {
+  @apply ml-16 flex flex-1 flex-col bg-surface-primary;
+}
+.main-container {
+  @apply relative flex  flex-1 flex-col;
+  background-image: linear-gradient(62deg, #8ec5fc3b 0%, #e0c3fc6b 100%);
+}
+
+.rangeslider {
+  @apply relative;
+}
+.rangeslider input[type='range'] {
+  @apply w-full appearance-none disabled:opacity-25;
+}
+
+.rangeslider input[type='range']:focus {
+  outline: none;
+}
+
+.rangeslider input[type='range'] {
+  @apply bg-[#374151] text-center;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(83, 83, 83, 0.3);
+}
+.rangeslider input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  @apply -my-2 h-[20px] w-[20px] cursor-pointer rounded-full bg-[#374151] disabled:cursor-default;
+  border: 2px solid white;
+  box-shadow: 0 0 5px rgba(37, 31, 31, 0.3);
+}
+
+.rangeslider .input-circle {
+  @apply absolute -inset-y-1 -left-1 h-[20px] w-[20px] cursor-pointer rounded-full border-2 border-white bg-[#9ca3af] disabled:cursor-default;
+}
+
+.ob-helptext {
+  @apply text-sm text-gray-500;
+}
+
+.ob-spacing {
+  @apply space-y-6;
+}
+.ob-label {
+  @apply block text-base leading-6 text-gray-700;
+}
+
+.grants-card {
+  @apply rounded-lg border border-gray-600;
+}
+.grants-cardlogo {
+  @apply -ml-[1px] -mt-3 flex w-full;
+}
+.grants-card-badge {
+  @apply flex rounded-tl-lg border-r-0 border-gray-300 bg-[#475467] px-4 py-1 text-white;
+}
+.grants-card-body {
+  @apply flex-1 space-y-4 p-5 text-center text-gray-600;
+}
+
+.grabbable {
+  cursor: grab !important;
+  margin-right: 10px;
+}
+
+.grabbable:active {
+  cursor: grabbing !important;
+  margin-right: 10px;
+}
+
+.proxy-link:hover button {
+  opacity: 100;
+  margin-left: -5px;
+}
+
+button.breadcrumb-arrow {
+  margin-left: -28px;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+:disabled {
+  cursor: not-allowed;
+}
+
+.footer_style {
+  @apply flex w-full flex-wrap items-center justify-center gap-4 p-3;
+}
+
+.fieldSet_style {
+  @apply rounded-lg border border-gray-300 bg-black-5 p-4 shadow-md;
+  box-shadow: 0px 15px 20px -10px rgb(128 128 128 / 50%);
+}
+
+.fieldSet_legend {
+  @apply rounded-full border border-gray-300 bg-black-5 px-3 py-1 font-bold text-gray-700;
+}
+.month-day-flatpickr input.numInput.cur-year {
+  display: none;
+}
+
+.bg-stripes-gray {
+  background-color: #9ca3af1a;
+  background-image: linear-gradient(
+    135deg,
+    #9999 10%,
+    #0000 0,
+    #0000 50%,
+    #9999 0,
+    #9999 60%,
+    #0000 0,
+    #0000
+  );
+  background-size: 6px 6px;
+}
+.ob-dialog-overlay {
+  @apply fixed inset-0 bg-gray-500 bg-opacity-25;
+
+  .overlay-pattern {
+    @apply flex h-screen w-screen items-center justify-center bg-gradient-to-r from-black-10 via-white/50 to-black-10 to-90% backdrop-grayscale backdrop-opacity-70;
+    .vlines-pattern {
+      @apply bg-stripes-gray absolute inset-0 opacity-30;
+    }
+  }
+}
+
+.FooterSticky {
+  @apply sticky bottom-0 rounded-b-lg border-t border-gray-300 bg-gray-300/10 p-4 backdrop-blur backdrop-filter;
+}
+
+.StatusBadge {
+  @apply inline-flex items-center rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset;
+  &.ActiveStatus {
+    @apply bg-green-50 text-green-700 ring-green-600/20;
+  }
+  &.YetToStartStatus {
+    @apply bg-yellow-50 text-yellow-800 ring-yellow-600/20;
+  }
+  &.ExpriedStatus {
+    @apply bg-red-50 text-red-700 ring-red-600/10;
+  }
+  &.InActiveStatus {
+    @apply bg-gray-50 text-gray-600 ring-gray-500/10;
+  }
+}
+
+.ob-sub-slider {
+  @apply absolute flex flex-col bottom-0 right-full  min-w-96 rounded-bl rounded-tl border-0 border-r border-solid border-gray-300 bg-surface-primary p-0;
+
+  .ob-sub-header {
+    @apply p-3 border-b border-gray-300;
+  }
+  .ob-sub-slider-body {
+    @apply overflow-auto min-h-72 flex-1;
+  }
+  .ob-sub-slider-footer {
+    @apply flex justify-end p-3;
+  }
+}
+
+// AI-ASSISTED: Cursor
+// PROMPT: Add global CSS styles for Tippy tooltips appended to document.body to ensure padding: 0 applies correctly
+// ACCEPTED-BY: user
+.tippy-content:has(.review-tabs-table-wrapper),
+.tippy-box[data-theme="light"] .tippy-content:has(.review-tabs-table-wrapper),
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .tippy-content,
+body .tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .tippy-content {
+  padding: 0 !important;
+  max-width: 600px !important;
+  max-height: 500px !important;
+  overflow: visible !important;
+}
+
+// Remove all rounded corners from tables inside Tippy tooltips
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper {
+  border-radius: 0 !important;
+}
+
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table {
+  border-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-collapse: separate !important;
+}
+
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table thead th,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table thead th,
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-header-cell,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-header-cell {
+  border-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody td,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody td,
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-cell,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-cell {
+  border-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody tr:first-child td,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody tr:first-child td {
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+}
+
+.tippy-box:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody tr:last-child td,
+.tippy-box[data-theme="light"]:has(.review-tabs-table-wrapper) .review-tabs-table-wrapper table tbody tr:last-child td {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+/* Only applies when BOTH themes are present */
+.tippy-box[data-theme~='light'][data-theme~='no-padding'] .tippy-content {
+  padding: 0 !important;
+}

@@ -1,0 +1,84 @@
+{
+  "name": "figma-to-feature",
+  "description": "Turns a Figma design into a React feature folder entirely inside onebill-shell-starter, using only components and CSS classes that already exist in this project. Connects to Figma via MCP as the sole input source — no pre-extracted data, no sibling projects. Fails hard if the design needs a primitive that doesn't exist here.",
+  "prompt": "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/.kiro/agents/figma-to-feature.prompt.md",
+  "tools": [
+    "fs_read",
+    "fs_write",
+    "grep",
+    "glob",
+    "code",
+    "execute_bash",
+    "add_figma_file",
+    "view_node",
+    "read_comments"
+  ],
+  "allowedTools": [
+    "fs_read",
+    "grep",
+    "glob",
+    "code",
+    "add_figma_file",
+    "view_node",
+    "read_comments"
+  ],
+  "toolsSettings": {
+    "fs_write": {
+      "allowedPaths": [
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/Routes/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/constants/RouteConstants.jsx",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/components/Layout/useSideMenuData.jsx"
+      ],
+      "deniedPaths": [
+        "/home/shibu/workspace/OneBill-Core/reactjs/pricing-studio/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/core/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/payment/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/SelfCareReDesign/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/components/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/**",
+        "/home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/translations/**"
+      ]
+    },
+    "execute_bash": {
+      "autoAllowReadonly": true,
+      "allowedCommands": [
+        "ls",
+        "cat",
+        "head",
+        "tail",
+        "wc",
+        "find",
+        "stat"
+      ]
+    }
+  },
+  "resources": [
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/components/index.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/index.scss",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/Routes/StickyFooter.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/Routes/RootRouting.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/constants/RouteConstants.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/components/Layout/useSideMenuData.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/SettlementPolicyMainView.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/CreateSettlementPolicyMainView.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/SettlementPolicy.css",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/hooks/useSettlementPolicyData.js",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/components/SettlementPolicyBrandingHeader.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/components/SettlementPolicyPageHeader.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/components/SettlementPolicyTable.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/components/SettlementPolicyForm.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/pages/SettlementPolicy/components/SettlementRuleSection.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/Routes/SettlementPolicy/SettlementPolicyRouting.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/ListingPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/ListingWithTabsPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/ListingCardPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/FormPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/TabbedFormPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/SplitPaneLayoutPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/RulesSplitEditorPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/OverlayChildLayoutPage.jsx",
+    "file:///home/shibu/workspace/OneBill-Core/reactjs/onebill-shell-starter/src/samples/CardsPage.jsx"
+  ],
+  "welcomeMessage": "Paste a Figma URL. I'll read the design via the Figma MCP, generate the feature folder using only components and CSS from onebill-shell-starter/src/, and print the cp -r command to promote it into pricing-studio when you're ready."
+}

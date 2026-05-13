@@ -1,0 +1,59 @@
+.obds-table-wrap {
+  @apply table w-full table-auto;
+}
+
+// Table Header Data
+
+.ob-table-list-wrapper {
+  @apply relative flex min-h-full w-[calc(100vw-10rem)] min-w-full flex-col overflow-x-auto;
+}
+.obds-table-head {
+  @apply table-row bg-primary/20 capitalize;
+
+  .obds-cell {
+    @apply table-cell cursor-default whitespace-nowrap border-b border-gray-300 px-3 py-1 text-left text-base font-normal;
+    label {
+      @apply text-color-base brightness-[.4];
+    }
+  }
+}
+
+// Table Data
+.obds-table-row-group {
+  @apply table-row-group;
+
+  .obds-table-row {
+    @apply table-row bg-surface-primary hover:bg-primary/5;
+
+    .obds-cell {
+      @apply table-cell whitespace-nowrap border-b border-gray-300 p-2.5 align-middle text-base;
+    }
+  }
+}
+
+.product-code {
+  @apply text-sm;
+}
+
+.price-plan-count {
+  div {
+    @apply relative -top-0.5 inline-block min-h-[20px] min-w-[20px] scale-90 rounded bg-slate-100 px-1.5 py-0.5 text-sm;
+  }
+}
+
+// .table-footer-sticky {
+//   @apply sticky -bottom-1 z-10 flex items-center justify-between gap-3 border-t border-gray-300 bg-white bg-opacity-80 px-5 py-2 backdrop-blur backdrop-filter;
+// }
+
+.obds-table-row-group .row-selected {
+  @apply bg-black/5 hover:bg-black/5;
+  box-shadow: inset 2px 0 0 rgb(var(--primaryThemeColor));
+}
+
+// .obds-cell:last-child {
+//   border-right: 0;
+// }
+
+// .obds-table-row:last-child>div.obds-cell {
+//   border-bottom: 0;
+// }

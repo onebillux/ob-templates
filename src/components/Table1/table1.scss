@@ -1,0 +1,34 @@
+.obds-table1-wrap {
+  @apply table min-w-full rounded-xl border border-gray-300 shadow-lg;
+}
+
+.obds-table1-head {
+  @apply table-row capitalize;
+
+  .obds-cell1 {
+    @apply table-cell whitespace-nowrap border-b border-gray-200 bg-primary/10 py-2 pl-4 pr-3 text-left text-base text-gray-800 first:rounded-tl-xl last:rounded-tr-xl;
+    label {
+      @apply text-primary brightness-[0.4];
+    }
+  }
+}
+.obds-table1-row-group {
+  @apply table-row-group;
+
+  .obds-table1-row {
+    @apply table-row bg-surface-primary/80 transition-all hover:bg-primary/5;
+
+    .obds-cell1 {
+      @apply table-cell whitespace-nowrap border-b border-gray-300 py-2 pl-4 pr-3 align-middle text-base font-medium text-gray-900;
+
+      .obds-cell-align {
+        @apply flex items-center;
+      }
+    }
+    &:last-child {
+      .obds-cell1 {
+        @apply border-0 first:rounded-bl-xl last:rounded-br-xl;
+      }
+    }
+  }
+}

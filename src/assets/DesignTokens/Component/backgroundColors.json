@@ -1,0 +1,21 @@
+{
+  "base": "rgb(var(--base-bg-color)/<alpha-value>)",
+
+  "surface-primary": "rgb(var(--primary-bg)/<alpha-value>)",
+
+  "surface-secondary": "rgb(var(--secondary-bg)/<alpha-value>)",
+
+  "white": "rgb(var(--white)/<alpha-value>)",
+  "white-85": "rgb(var(--white)/0.85)",
+  "white-75": "rgb(var(--white)/0.75)",
+  "white-50": "rgb(var(--white)/0.5)",
+  "white-25": "rgb(var(--white)/0.25)",
+  "white-10": "rgb(var(--white)/0.1)",
+
+  "black": "rgb(var(--black)/<alpha-value>)",
+  "black-75": "rgb(var(--black)/0.75)",
+  "black-50": "rgb(var(--black)/0.5)",
+  "black-25": "rgb(var(--black)/0.25)",
+  "black-10": "rgb(var(--black)/0.1)",
+  "black-5": "rgb(var(--black)/0.05)"
+}

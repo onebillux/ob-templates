@@ -1,0 +1,104 @@
+.ob-form-group {
+  @apply font-sans;
+}
+.ob-input-group {
+  @apply relative box-border flex rounded border border-gray-300 bg-transparent bg-white focus-within:border-transparent focus-within:outline-none focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-0;
+
+  /* .ob-input-group {
+      @apply focus-within:border-transparent focus-within:outline-none focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-0;
+    } */
+
+  .ob-form-input::-webkit-input-placeholder,
+  .ob-form-input::-moz-placeholder,
+  .ob-form-input:-ms-input-placeholder,
+  .ob-form-input:-moz-placeholder {
+    @apply text-gray-600;
+  }
+
+  //   .ob-input-group , input[type='text'] .ob-form-input
+  //  {
+  //     @apply disabled:cursor-not-allowed  disabled:bg-gray-300 disabled:text-gray-500 disabled:ring-gray-200 disabled:focus-within:ring-0;
+  //   }
+  input[type='text'].ob-form-input,
+  input[type='email'].ob-form-input,
+  input[type='url'].ob-form-input,
+  input[type='password'].ob-form-input,
+  input[type='file'].ob-form-input,
+  input[type='number'].ob-form-input,
+  input[type='date'].ob-form-input,
+  input[type='datetime-local'].ob-form-input,
+  input[type='month'].ob-form-input,
+  input[type='search'].ob-form-input,
+  input[type='tel'].ob-form-input,
+  input[type='time'].ob-form-input,
+  input[type='week'].ob-form-input,
+  [multiple],
+  textarea,
+  select {
+    @apply h-auto w-full border-0 border-none bg-transparent px-2 py-1.5 text-sm outline-none focus:ring-0;
+  }
+  .ob-input-group-append,
+  .ob-input-group-prepend {
+    @apply flex items-center text-sm;
+  }
+  .ob-input-group-prepend {
+    @apply pl-2;
+  }
+  .ob-input-group-append {
+    @apply pr-2;
+  }
+}
+.ob-valid-feedback,
+.ob-invalid-feedback {
+  @apply block text-sm leading-snug;
+}
+@mixin form-outline {
+  @apply focus-within:border-transparent focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-0;
+}
+.ob-is-valid {
+  //   @apply focus-within:border-transparent focus-within:outline-none focus-within:ring-2 focus-within:ring-green-600 focus-within:ring-offset-0;
+  @include form-outline;
+  @apply border-2 border-green-500/30 bg-green-50/50 focus-within:ring-green-600;
+}
+.ob-is-invalid {
+  //   @apply focus-within:border-transparent focus-within:outline-none focus-within:ring-2 focus-within:ring-red-600 focus-within:ring-offset-0;
+  @include form-outline;
+  @apply border-2 border-red-500/30 bg-red-50/50 focus-within:ring-red-600;
+}
+.ob-invalid-feedback {
+  @apply text-red-600;
+}
+.ob-valid-feedback {
+  @apply text-green-600;
+}
+
+input[type='search']::-webkit-search-cancel-button {
+  @apply appearance-none bg-no-repeat p-2;
+  background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23dc3545' viewBox='-2 -2 7 7'%3e%3cpath stroke='%23dc3545' d='M0 0l3 3m0-3L0 3'/%3e%3ccircle r='.5'/%3e%3ccircle cx='3' r='.5'/%3e%3ccircle cy='3' r='.5'/%3e%3ccircle cx='3' cy='3' r='.5'/%3e%3c/svg%3E");
+}
+// input[type='search'].obds-input,
+// ::-webkit-search-cancel-button {
+//   appearance: none;
+//   background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23dc3545' viewBox='-2 -2 7 7'%3e%3cpath stroke='%23dc3545' d='M0 0l3 3m0-3L0 3'/%3e%3ccircle r='.5'/%3e%3ccircle cx='3' r='.5'/%3e%3ccircle cy='3' r='.5'/%3e%3ccircle cx='3' cy='3' r='.5'/%3e%3c/svg%3E");
+//   background-repeat: no-repeat;
+//   padding: 8px;
+// }
+.input[type='file'].ob-form-input::file-selector-button {
+  @apply appearance-none border-0 bg-transparent;
+}
+
+.ob-helptext {
+  @apply text-sm text-gray-500;
+}
+.ob-label {
+  @apply block text-base leading-6 text-gray-700;
+}
+
+input[type='number'].ob-form-input,
+::-webkit-inner-spin-button,
+input[type='number'].ob-form-input,
+::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
